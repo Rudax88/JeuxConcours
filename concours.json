@@ -1,9 +1,23 @@
 {
- "maj": "2026-11-29T12:58",
+ "maj": "2026-11-30T14:56",
  "erreurs": [
   "Concours.ch"
  ],
  "concours": [
+  {
+   "titre": "Denner – Gagnez un iPhone 18 Pro, des cartes cadeaux Denner et Migrol et des packs fan de hockey",
+   "lot": "",
+   "lien": "https://radin.ch/denner-gagnez-un-iphone-18-pro-des-cartes-cadeaux-denner-et-migrol-et-des-packs-fan-de-hockey/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Migipedia – Testez les biscuites de Noël « étoiles filantes »",
+   "lot": "",
+   "lien": "https://radin.ch/migipedia-testez-les-biscuites-de-noel-etoiles-filantes/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
   {
    "titre": "Cher-Mignon –  Gagnez un week-end inoubliable à Zermatt",
    "lot": "",
@@ -57,20 +71,6 @@
    "titre": "Migipedia – Testez gratuitement les soins naturels de Natural Cosmetics",
    "lot": "",
    "lien": "https://radin.ch/migipedia-testez-gratuitement-les-soins-naturels-de-natural-cosmetics/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Migipedia – Testez gratuitement 4 mélanges d’épices Cape Herb & Spice cet hiver",
-   "lot": "",
-   "lien": "https://radin.ch/migipedia-testez-gratuitement-4-melanges-depices-cape-herb-spice-cet-hiver/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Freche Freunde – Gagnez une Snackbox Freche Freunde",
-   "lot": "",
-   "lien": "https://radin.ch/freche-freunde-gagnez-une-snackbox-freche-freunde/",
    "dateFin": null,
    "source": "Radin.ch"
   },
