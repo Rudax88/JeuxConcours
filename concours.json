@@ -1,9 +1,30 @@
 {
- "maj": "2026-11-30T14:56",
+ "maj": "2026-12-01T22:17",
  "erreurs": [
   "Concours.ch"
  ],
  "concours": [
+  {
+   "titre": "Famigros – Gagnez l’une des 3 cartes cadeaux Migros d’une valeur de 1000 CHF",
+   "lot": "",
+   "lien": "https://radin.ch/famigros-gagnez-lune-des-3-cartes-cadeaux-migros-dune-valeur-de-1000-chf/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Burger King App – Plus de 60 000 cadeaux à gagner avec Whopper Wonderland",
+   "lot": "",
+   "lien": "https://radin.ch/burger-king-app-plus-de-60-000-cadeaux-a-gagner-avec-whopper-wonderland/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Foodlovers – Gagnez des paniers garnis remplis de délicieux produits",
+   "lot": "",
+   "lien": "https://radin.ch/foodlovers-gagnez-des-paniers-garnis-remplis-de-delicieux-produits/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
   {
    "titre": "Denner – Gagnez un iPhone 18 Pro, des cartes cadeaux Denner et Migrol et des packs fan de hockey",
    "lot": "",
@@ -50,27 +71,6 @@
    "titre": "Bell – Gagnez l’un des 10 barbecues de table Solis 5 en 1",
    "lot": "",
    "lien": "https://radin.ch/bell-gagnez-lun-des-10-barbecues-de-table-solis-5-en-1/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Backstar – Gagnez chaque mois un Kenwood Cooking Chef",
-   "lot": "",
-   "lien": "https://radin.ch/backstar-gagnez-chaque-mois-un-kenwood-cooking-chef/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Migusto – Gagnez  5 cartes cadeaux Migros d’une valeur de 100 francs chacune",
-   "lot": "",
-   "lien": "https://radin.ch/migusto-gagnez-5-cartes-cadeaux-migros-dune-valeur-de-100-francs-chacune/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Migipedia – Testez gratuitement les soins naturels de Natural Cosmetics",
-   "lot": "",
-   "lien": "https://radin.ch/migipedia-testez-gratuitement-les-soins-naturels-de-natural-cosmetics/",
    "dateFin": null,
    "source": "Radin.ch"
   },
