@@ -1,9 +1,16 @@
 {
- "maj": "2026-12-01T22:17",
+ "maj": "2026-12-03T03:28",
  "erreurs": [
   "Concours.ch"
  ],
  "concours": [
+  {
+   "titre": "Migros Magazine, Mots fléchés – Gagnez 2 cartes cadeaux Migros d’une valeur de 100 francs chacune",
+   "lot": "",
+   "lien": "https://radin.ch/migros-magazine-mots-fleches-gagnez-2-cartes-cadeaux-migros-dune-valeur-de-100-francs-chacune-45/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
   {
    "titre": "Famigros – Gagnez l’une des 3 cartes cadeaux Migros d’une valeur de 1000 CHF",
    "lot": "",
@@ -64,13 +71,6 @@
    "titre": "Intersport – Gagnez une INTERSPORT Card d’une valeur de CHF 200.-",
    "lot": "",
    "lien": "https://radin.ch/intersport-gagnez-une-intersport-card-dune-valeur-de-chf-200/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Bell – Gagnez l’un des 10 barbecues de table Solis 5 en 1",
-   "lot": "",
-   "lien": "https://radin.ch/bell-gagnez-lun-des-10-barbecues-de-table-solis-5-en-1/",
    "dateFin": null,
    "source": "Radin.ch"
   },
