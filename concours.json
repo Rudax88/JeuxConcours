@@ -1,9 +1,23 @@
 {
- "maj": "2026-12-04T04:59",
+ "maj": "2026-12-05T12:59",
  "erreurs": [
   "Concours.ch"
  ],
  "concours": [
+  {
+   "titre": "Aldi Suisse Tours – Gagnez 3 nuits de rêve à Grindelwald",
+   "lot": "",
+   "lien": "https://radin.ch/aldi-suisse-tours-gagnez-3-nuits-de-reve-a-grindelwald/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Burger King – Gagnez 1000 CHF pour gâter vos proches",
+   "lot": "",
+   "lien": "https://radin.ch/burger-king-gagnez-1000-chf-pour-gater-vos-proches/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
   {
    "titre": "Migros Neuchâtel-Fribourg – Bricolez votre paquet et gagnez une carte cadeau de CHF 20.– (plus une surprise offerte )",
    "lot": "",
@@ -57,20 +71,6 @@
    "titre": "Migipedia – Testez les biscuites de Noël « étoiles filantes »",
    "lot": "",
    "lien": "https://radin.ch/migipedia-testez-les-biscuites-de-noel-etoiles-filantes/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Cher-Mignon –  Gagnez un week-end inoubliable à Zermatt",
-   "lot": "",
-   "lien": "https://radin.ch/cher-mignon-gagnez-un-week-end-inoubliable-a-zermatt/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Coopération Mag – Gagnez une carte cadeau d’une valeur de 100 CHF",
-   "lot": "",
-   "lien": "https://radin.ch/cooperation-mag-gagnez-une-carte-cadeau-dune-valeur-de-100-chf-8/",
    "dateFin": null,
    "source": "Radin.ch"
   },
