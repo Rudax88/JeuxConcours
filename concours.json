@@ -1,9 +1,37 @@
 {
- "maj": "2026-12-13T18:52",
+ "maj": "2026-12-14T20:28",
  "erreurs": [
   "Concours.ch"
  ],
  "concours": [
+  {
+   "titre": "Roland – Gagnez votre équipement de ski",
+   "lot": "",
+   "lien": "https://radin.ch/roland-gagnez-votre-equipement-de-ski/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Kuhn Rikon – Gagnez l’un des 3 sets de fondue au fromage « Forêt »",
+   "lot": "",
+   "lien": "https://radin.ch/kuhn-rikon-gagnez-lun-des-3-sets-de-fondue-au-fromage-foret/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Intersport – Gagnez l’une des 5 cartes cadeau d’une valeur de 250 CHF chacune",
+   "lot": "",
+   "lien": "https://radin.ch/intersport-gagnez-lune-des-5-cartes-cadeau-dune-valeur-de-250-chf-chacune/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Migipedia – Testez les nouvelles éponges Eco",
+   "lot": "",
+   "lien": "https://radin.ch/migipedia-testez-les-nouvelles-eponges-eco/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
   {
    "titre": "Coopération, Mots fléchés – Gagnez 2 cartes cadeaux Coop de 250 CHF chacune",
    "lot": "",
@@ -43,34 +71,6 @@
    "titre": "Coopération Mag – Gagnez une carte cadeau d’une valeur de 100 CHF",
    "lot": "",
    "lien": "https://radin.ch/cooperation-mag-gagnez-une-carte-cadeau-dune-valeur-de-100-chf-9/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Aldi Suisse Tours – Gagnez 3 nuits de rêve à Grindelwald",
-   "lot": "",
-   "lien": "https://radin.ch/aldi-suisse-tours-gagnez-3-nuits-de-reve-a-grindelwald/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Burger King – Gagnez 1000 CHF pour gâter vos proches",
-   "lot": "",
-   "lien": "https://radin.ch/burger-king-gagnez-1000-chf-pour-gater-vos-proches/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Migros Neuchâtel-Fribourg – Bricolez votre paquet et gagnez une carte cadeau de CHF 20.– (plus une surprise offerte )",
-   "lot": "",
-   "lien": "https://radin.ch/migros-neuchatel-fribourg-bricolez-votre-paquet-et-gagnez-une-carte-cadeau-de-chf-20-plus-une-surprise-offerte/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Coop Pronto – Gagnez 3x CHF 100.- à dépenser sur le shop en ligne sluups",
-   "lot": "",
-   "lien": "https://radin.ch/coop-pronto-gagnez-3x-chf-100-a-depenser-sur-le-shop-en-ligne-sluups/",
    "dateFin": null,
    "source": "Radin.ch"
   },
