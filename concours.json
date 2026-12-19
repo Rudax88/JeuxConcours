@@ -1,9 +1,23 @@
 {
- "maj": "2026-12-18T10:21",
+ "maj": "2026-12-19T09:53",
  "erreurs": [
   "Concours.ch"
  ],
  "concours": [
+  {
+   "titre": "Coop Pronto – Gagnez 6x 6 bouteilles de Freixenet!",
+   "lot": "",
+   "lien": "https://radin.ch/coop-pronto-gagnez-6x-6-bouteilles-de-freixenet/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
+  {
+   "titre": "Coop Pronto – Gagnez l’un des 10 bons Coop Pronto d’une valeur de CHF 50.–",
+   "lot": "",
+   "lien": "https://radin.ch/coop-pronto-gagnez-lun-des-10-bons-coop-pronto-dune-valeur-de-chf-50-2/",
+   "dateFin": null,
+   "source": "Radin.ch"
+  },
   {
    "titre": "Cailler – Gagnez des chocolats de Noël Cailler",
    "lot": "",
@@ -57,20 +71,6 @@
    "titre": "Intersport – Gagnez l’une des 5 cartes cadeau d’une valeur de 250 CHF chacune",
    "lot": "",
    "lien": "https://radin.ch/intersport-gagnez-lune-des-5-cartes-cadeau-dune-valeur-de-250-chf-chacune/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Migipedia – Testez les nouvelles éponges Eco",
-   "lot": "",
-   "lien": "https://radin.ch/migipedia-testez-les-nouvelles-eponges-eco/",
-   "dateFin": null,
-   "source": "Radin.ch"
-  },
-  {
-   "titre": "Coopération, Mots fléchés – Gagnez 2 cartes cadeaux Coop de 250 CHF chacune",
-   "lot": "",
-   "lien": "https://radin.ch/cooperation-mots-fleches-gagnez-2-cartes-cadeaux-coop-de-250-chf-chacune-40/",
    "dateFin": null,
    "source": "Radin.ch"
   },
